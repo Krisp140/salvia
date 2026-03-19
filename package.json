@@ -1,0 +1,20 @@
+{
+  "name": "salvia",
+  "private": true,
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "test": "turbo test",
+    "lint": "turbo lint",
+    "dev:cluster": "concurrently -n node1,node2,node3,ui -c blue,green,yellow,magenta \"pnpm --filter @salvia/node start -- --roles orchestrator,researcher --api-port 3001\" \"pnpm --filter @salvia/node start -- --roles coder,executor --api-port 3002\" \"pnpm --filter @salvia/node start -- --roles analyst,critic --api-port 3003\" \"pnpm --filter @salvia/ui dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "turbo": "^2.4.4",
+    "typescript": "^5.7.3"
+  },
+  "packageManager": "pnpm@9.15.4",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

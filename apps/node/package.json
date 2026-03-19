@@ -1,0 +1,26 @@
+{
+  "name": "@salvia/node",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/main.ts",
+    "build": "tsc",
+    "dev": "tsx watch src/main.ts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@salvia/core": "workspace:*",
+    "@salvia/network": "workspace:*",
+    "@salvia/agent": "workspace:*",
+    "@salvia/orchestrator": "workspace:*",
+    "@salvia/server": "workspace:*",
+    "dotenv": "^16.4.7",
+    "pino": "^9.6.0",
+    "pino-pretty": "^13.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  }
+}
